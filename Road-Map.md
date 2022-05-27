@@ -5,18 +5,27 @@ This is not a Definitive Road Map. Your pace and order of operation may differ f
 Weekend:
 
 - Plan application features and what that looks like code-wise and visually.
+   --Generally have a good idea
 - Plan your work flow using your Kanban Board
+   --Have started making this on most features
 - Create documentation for Wiki
+   --Complete for now but will add more
 - CSS for landing page and authentication
+   --Probably make it similar to previous project
 - Research the app you are cloning and tools needed
-- COMPLETED - Finish Authenticate Me if you haven't
+   --Generally have a good idea
+- Finish Authenticate Me if you haven't
+   -- Completed
 
 Monday:
 
 - Show your deployed Authenticate Me at standup
+  --Auth is deployed
 - Finish planning application routes, components and approach
 - Get project approval from Advisors
+   --Complete
 - Turn in Wiki Documentation
+   --Complete
 - Migrations, Seeders, Routes for first full CRUD feature
 
 Tuesday:
