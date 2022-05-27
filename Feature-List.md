@@ -4,9 +4,12 @@
 * Users can view businesses
 * Users can update their business
 * Users can delete their business
-* Users can review a business
-* BONUS Users can like a business
-* BONUS Users Mark Reviews as funny or cool
+* Users can create a review for a business
+* Users can update a review for a business
+* Users can delete a review for a business
+* Users can read reviews for a business
+* BONUS Users can like and unlike a business
+* BONUS Users Mark Reviews as funny or cool and undo this
 * BONUS Users will have a profile page
 * Bonus Users can have friends
 
